@@ -1,0 +1,40 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":1,\"hits\":[{\"imageId\":\"skills\",\"objectId\":\"sha256-d6daa0846d8afaf830bf72f8534f4d42f10fe0b8940b904c46fc72f34e903554\",\"kind\":\"chunk\",\"excerpt\":\"source: skills/geo-evidence-gate/SKILL.md\\nlocator: lines 14-16\\n\\n## Provenance rule GEO-PROV-03\\nA coordinate reference tag is insufficient unless origin and any transformation are documented. Missing datum/axis, unknown provenance, unsupported CRS, or undocumented suitability of the projected area must HOLD. A known degree interface may be approved for *routing* to a geodesic engine, not certified for any required survey error tolerance. For this compact demonstration, only GeoJSON/WGS84 and explicitly declared EPSG:4326 degree input and UTM-zone metre input are supported. A review gate can return READY_FOR_GEODESIC or READY_FOR_PROJECTED as a routing choice, not a validated distance. Use separate numeric tests and real survey quality control for actual accuracy.\",\"start\":0,\"end\":772,\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-d6292e5e6e853d997091351265eae8c93fd4f848741f3d89ebfcd51cb169ea72\",\"resultRoot\":\"sha256-4236ce4a1ee90a5088d80cef281b9503b1d695ce3980045e587df10dcdf50f3a\",\"receiptId\":\"qr_bd0e74668d96446b99c93bfb\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"skills\",\"receiptId\":\"qr_bd0e74668d96446b99c93bfb\",\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-d6292e5e6e853d997091351265eae8c93fd4f848741f3d89ebfcd51cb169ea72\",\"resultRoot\":\"sha256-4236ce4a1ee90a5088d80cef281b9503b1d695ce3980045e587df10dcdf50f3a\",\"match\":\"all\"}]}"
+      }
+    ],
+    "structuredContent": {
+      "version": 1,
+      "hits": [
+        {
+          "imageId": "skills",
+          "objectId": "sha256-d6daa0846d8afaf830bf72f8534f4d42f10fe0b8940b904c46fc72f34e903554",
+          "kind": "chunk",
+          "excerpt": "source: skills/geo-evidence-gate/SKILL.md\nlocator: lines 14-16\n\n## Provenance rule GEO-PROV-03\nA coordinate reference tag is insufficient unless origin and any transformation are documented. Missing datum/axis, unknown provenance, unsupported CRS, or undocumented suitability of the projected area must HOLD. A known degree interface may be approved for *routing* to a geodesic engine, not certified for any required survey error tolerance. For this compact demonstration, only GeoJSON/WGS84 and explicitly declared EPSG:4326 degree input and UTM-zone metre input are supported. A review gate can return READY_FOR_GEODESIC or READY_FOR_PROJECTED as a routing choice, not a validated distance. Use separate numeric tests and real survey quality control for actual accuracy.",
+          "start": 0,
+          "end": 772,
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-d6292e5e6e853d997091351265eae8c93fd4f848741f3d89ebfcd51cb169ea72",
+          "resultRoot": "sha256-4236ce4a1ee90a5088d80cef281b9503b1d695ce3980045e587df10dcdf50f3a",
+          "receiptId": "qr_bd0e74668d96446b99c93bfb",
+          "match": "all"
+        }
+      ],
+      "receipts": [
+        {
+          "imageId": "skills",
+          "receiptId": "qr_bd0e74668d96446b99c93bfb",
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-d6292e5e6e853d997091351265eae8c93fd4f848741f3d89ebfcd51cb169ea72",
+          "resultRoot": "sha256-4236ce4a1ee90a5088d80cef281b9503b1d695ce3980045e587df10dcdf50f3a",
+          "match": "all"
+        }
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 5
+}

@@ -1,0 +1,40 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":1,\"hits\":[{\"imageId\":\"skills\",\"objectId\":\"sha256-85ea8271efed86e81166e5e370f52dc53ff782857aa6d44c829f50ae82e8e22a\",\"kind\":\"chunk\",\"excerpt\":\"source: skills/geo-evidence-gate/SKILL.md\\nlocator: lines 11-13\\n\\n## Unit rule GEO-UNIT-02\\nFor a metre distance, do not use planar Euclidean arithmetic on angular coordinates, or take planar Web Mercator metres as ground distance. For documented WGS84 geographic points choose an ellipsoidal geodesic engine. If projected coordinates are used, require identical explicit CRS, metre units, documented area of use and distortion/error suitability; otherwise HOLD. Merely assigning metadata is not a transformation. Reference: PostGIS ST_Distance description and examples (https://postgis.net/docs/ST_Distance.html); PROJ FAQ, geodesic calculations (https://proj.org/en/stable/faq.html#how-do-i-calculate-distances-directions-on-the-surface-of-the-earth).\",\"start\":0,\"end\":750,\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-1ef1ca437a10dda48c4a6133b303ff8967c98f5fa4ef08b7a5bb2f2c4514318c\",\"resultRoot\":\"sha256-ee4bba166442be2608c9c58809a2a0f43eabc5e789910fd1a2406d998aceef45\",\"receiptId\":\"qr_4bf2c4a69616477f9a38ec7d\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"skills\",\"receiptId\":\"qr_4bf2c4a69616477f9a38ec7d\",\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-1ef1ca437a10dda48c4a6133b303ff8967c98f5fa4ef08b7a5bb2f2c4514318c\",\"resultRoot\":\"sha256-ee4bba166442be2608c9c58809a2a0f43eabc5e789910fd1a2406d998aceef45\",\"match\":\"all\"}]}"
+      }
+    ],
+    "structuredContent": {
+      "version": 1,
+      "hits": [
+        {
+          "imageId": "skills",
+          "objectId": "sha256-85ea8271efed86e81166e5e370f52dc53ff782857aa6d44c829f50ae82e8e22a",
+          "kind": "chunk",
+          "excerpt": "source: skills/geo-evidence-gate/SKILL.md\nlocator: lines 11-13\n\n## Unit rule GEO-UNIT-02\nFor a metre distance, do not use planar Euclidean arithmetic on angular coordinates, or take planar Web Mercator metres as ground distance. For documented WGS84 geographic points choose an ellipsoidal geodesic engine. If projected coordinates are used, require identical explicit CRS, metre units, documented area of use and distortion/error suitability; otherwise HOLD. Merely assigning metadata is not a transformation. Reference: PostGIS ST_Distance description and examples (https://postgis.net/docs/ST_Distance.html); PROJ FAQ, geodesic calculations (https://proj.org/en/stable/faq.html#how-do-i-calculate-distances-directions-on-the-surface-of-the-earth).",
+          "start": 0,
+          "end": 750,
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-1ef1ca437a10dda48c4a6133b303ff8967c98f5fa4ef08b7a5bb2f2c4514318c",
+          "resultRoot": "sha256-ee4bba166442be2608c9c58809a2a0f43eabc5e789910fd1a2406d998aceef45",
+          "receiptId": "qr_4bf2c4a69616477f9a38ec7d",
+          "match": "all"
+        }
+      ],
+      "receipts": [
+        {
+          "imageId": "skills",
+          "receiptId": "qr_4bf2c4a69616477f9a38ec7d",
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-1ef1ca437a10dda48c4a6133b303ff8967c98f5fa4ef08b7a5bb2f2c4514318c",
+          "resultRoot": "sha256-ee4bba166442be2608c9c58809a2a0f43eabc5e789910fd1a2406d998aceef45",
+          "match": "all"
+        }
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 4
+}

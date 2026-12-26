@@ -1,0 +1,108 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "f193e22e4087bc5c5546a75b05b2b8543e673280682aa23928f09dae1d4d87a7",
+    "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_0e8ec5ca568448c68760f6f7",
+    "createdAt": "2026-12-24T20:22:22.981Z",
+    "imageId": "skills",
+    "byteSha256": "f193e22e4087bc5c5546a75b05b2b8543e673280682aa23928f09dae1d4d87a7",
+    "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+    "query": "GEO-AXIS-01 GeoJSON axis order",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 10,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 3,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "geo-axis-01",
+              "phrase": false
+            },
+            {
+              "text": "geojson",
+              "phrase": false
+            },
+            {
+              "text": "axis",
+              "phrase": false
+            },
+            {
+              "text": "order",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522",
+      "hits": [
+        {
+          "objectId": "sha256-894d6479be374ff95f992a4409e660fc79fdeecaac2c21d9fc4ac56aaa1fc925",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-df1c025da33fd8639f2f640b1a784937b37a587ea7b89945b5194ebe15d38339"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-894d6479be374ff95f992a4409e660fc79fdeecaac2c21d9fc4ac56aaa1fc925",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-25523e1bd5d6e1f1199ed85459ac8e47eeed1413b7ac27ab48bbeb1e977ce22f"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-894d6479be374ff95f992a4409e660fc79fdeecaac2c21d9fc4ac56aaa1fc925",
+        "start": 0,
+        "end": 767
+      }
+    ]
+  }
+}

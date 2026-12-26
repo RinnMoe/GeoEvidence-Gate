@@ -1,0 +1,40 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"version\":1,\"hits\":[{\"imageId\":\"skills\",\"objectId\":\"sha256-894d6479be374ff95f992a4409e660fc79fdeecaac2c21d9fc4ac56aaa1fc925\",\"kind\":\"chunk\",\"excerpt\":\"source: skills/geo-evidence-gate/SKILL.md\\nlocator: lines 8-10\\n\\n## Axis rule GEO-AXIS-01\\nA standard GeoJSON position is expressed as longitude then latitude, in decimal degrees. A generic EPSG:4326 interface may expose authority-axis order instead. Never infer ordering because values are in range: both permutations can be numerically plausible. Require the actual input interface declaration and normalize to longitude/latitude before geodesic processing. Reject mismatched format/order, non-finite coordinates and out-of-range normalized degree values. Do not silently swap. Reference: RFC 7946 \u00a7\u00a73.1.1, 4 (https://www.rfc-editor.org/rfc/rfc7946.html); PROJ FAQ, axis ordering (https://proj.org/en/stable/faq.html#why-is-the-axis-ordering-in-proj-not-consistent).\",\"start\":0,\"end\":767,\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522\",\"resultRoot\":\"sha256-df1c025da33fd8639f2f640b1a784937b37a587ea7b89945b5194ebe15d38339\",\"receiptId\":\"qr_0e8ec5ca568448c68760f6f7\",\"match\":\"all\"}],\"receipts\":[{\"imageId\":\"skills\",\"receiptId\":\"qr_0e8ec5ca568448c68760f6f7\",\"stateRoot\":\"sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222\",\"planRoot\":\"sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522\",\"resultRoot\":\"sha256-df1c025da33fd8639f2f640b1a784937b37a587ea7b89945b5194ebe15d38339\",\"match\":\"all\"}]}"
+      }
+    ],
+    "structuredContent": {
+      "version": 1,
+      "hits": [
+        {
+          "imageId": "skills",
+          "objectId": "sha256-894d6479be374ff95f992a4409e660fc79fdeecaac2c21d9fc4ac56aaa1fc925",
+          "kind": "chunk",
+          "excerpt": "source: skills/geo-evidence-gate/SKILL.md\nlocator: lines 8-10\n\n## Axis rule GEO-AXIS-01\nA standard GeoJSON position is expressed as longitude then latitude, in decimal degrees. A generic EPSG:4326 interface may expose authority-axis order instead. Never infer ordering because values are in range: both permutations can be numerically plausible. Require the actual input interface declaration and normalize to longitude/latitude before geodesic processing. Reject mismatched format/order, non-finite coordinates and out-of-range normalized degree values. Do not silently swap. Reference: RFC 7946 \u00a7\u00a73.1.1, 4 (https://www.rfc-editor.org/rfc/rfc7946.html); PROJ FAQ, axis ordering (https://proj.org/en/stable/faq.html#why-is-the-axis-ordering-in-proj-not-consistent).",
+          "start": 0,
+          "end": 767,
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522",
+          "resultRoot": "sha256-df1c025da33fd8639f2f640b1a784937b37a587ea7b89945b5194ebe15d38339",
+          "receiptId": "qr_0e8ec5ca568448c68760f6f7",
+          "match": "all"
+        }
+      ],
+      "receipts": [
+        {
+          "imageId": "skills",
+          "receiptId": "qr_0e8ec5ca568448c68760f6f7",
+          "stateRoot": "sha256-aa34c6680bff50258b08619d6d9261deda1f1cb247b87c28599a24e5cb628222",
+          "planRoot": "sha256-ad84dbd8337fe373b4060d26c3acace85606abfe1543d70e2cf67a16d9d95522",
+          "resultRoot": "sha256-df1c025da33fd8639f2f640b1a784937b37a587ea7b89945b5194ebe15d38339",
+          "match": "all"
+        }
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 3
+}

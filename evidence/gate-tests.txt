@@ -1,0 +1,22 @@
+✔ valid angular route (1.501711ms)
+✔ degrees planar (0.146432ms)
+✔ wrong GeoJSON order (0.064267ms)
+✔ ambiguous axis (0.0526ms)
+✔ latitude range (0.156327ms)
+✔ NaN (0.071348ms)
+✔ authority axis (0.083506ms)
+✔ untagged provenance (0.049615ms)
+✔ CRS mismatch (0.232762ms)
+✔ UTM qualified (0.410021ms)
+✔ UTM unknown distortion (0.223558ms)
+✔ UTM wrong units (0.102715ms)
+✔ Web Mercator (0.039339ms)
+✔ UTM carried as GeoJSON (0.114243ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 120.594788
