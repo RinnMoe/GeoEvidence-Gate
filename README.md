@@ -1,6 +1,6 @@
-# GeoEvidence Gate — private submission candidate
-A compact original Lane 3 pack for reviewing requests for metre distances before an AI assistant chooses a GIS calculation method. Synthetic points only; no surveying, private datasets, measured accuracy, or actual geodesic evaluation claimed. Source documentation is paraphrased with direct links inside SKILL.md. Original code and text proposed under Apache-2.0 subject to the entrant's authorization. Test with Node 22+ using `node --test gate.test.mjs`.
-Knolo receipts will attest retrieval integrity, not factual correctness or survey accuracy. Do not submit before owner authorizes public release and accepts license; award is competitive, not guaranteed.
+# GeoEvidence Gate — Knolo Lane 3 submission
+A compact original Lane 3 pack for reviewing requests for metre distances before an AI assistant chooses a GIS calculation method. Synthetic points only; no surveying, private datasets, measured accuracy, or actual geodesic evaluation claimed. Source documentation is paraphrased with direct links inside SKILL.md. Released under Apache-2.0; see LICENSE. Test with Node 22+ using `node --test gate.test.mjs`.
+Knolo receipts will attest retrieval integrity, not factual correctness or survey accuracy.
 
 ## Evidence and replay
 - Node test result: all 14 synthetic decision cases passed.
@@ -12,4 +12,4 @@ Knolo receipts will attest retrieval integrity, not factual correctness or surve
 
 ## References and provenance
 Facts originally paraphrased from RFC 7946, PROJ's axis order/geodesic FAQ, and the PostGIS ST_Distance documentation linked in the skill. No third-party source text or code is copied. All coordinates, cases, policy text and reference code are synthetic/original. The image contains only the skill. The official runtime is represented by a locked dependency list and is not bundled. No private data or transcripts are included.
-AI disclosure: OpenAI Dot designed, authored, built and tested this candidate. A natural-person entrant must authorize publication and confirm rights before submission. The draft Apache-2.0 license is provided for review, not yet offered publicly.
+**AI disclosure and licence:** OpenAI Dot designed, authored, built and tested this entry. Human entrant Rinn authorizes the public release and submission under Apache-2.0 and stands behind the entry. Only original synthetic examples and code are included; no private data or transcripts.
